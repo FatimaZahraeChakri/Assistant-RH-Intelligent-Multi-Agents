@@ -1,0 +1,19 @@
+Titre du poste : Stagiaire Ingénieur(e) AI & Data Science
+Durée : 2 mois (Juillet - Août)
+Lieu : Casablanca (Hybride)
+
+Missions :
+- Participer à la conception et au développement de modèles de Machine Learning.
+- Manipuler et analyser des bases de données relationnelles et NoSQL.
+- Développer des API REST pour exposer les modèles prédictifs.
+
+Compétences techniques requises :
+- Maîtrise de Python.
+- Bonne connaissance des bases de données (SQL Server, MongoDB).
+- Expérience avec les bibliothèques ML : Scikit-learn, TensorFlow.
+- Notions en développement web (ex: Django ou .NET) appréciées.
+
+Profil recherché :
+- Étudiant(e) en 4ème année d'école d'ingénieurs en informatique ou Data Science.
+- Esprit d'analyse, autonomie et capacité à travailler en équipe.
+- Bon niveau en français et en anglais.

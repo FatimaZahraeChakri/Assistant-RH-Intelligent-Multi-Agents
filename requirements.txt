@@ -1,0 +1,25 @@
+# --- Cœur de l'Orchestration (Agents) ---
+langchain>=0.1.0
+langchain-community
+langchain-core
+
+# --- Cœur du RAG (Indexation et Recherche) ---
+llama-index>=0.10.0
+llama-index-core
+llama-index-readers-file    # Pour lire les PDF
+llama-index-vector-stores-chroma # Pour lier LlamaIndex à ChromaDB
+
+# --- Fournisseurs LLM et Embeddings ---
+langchain-groq              # Si tu utilises l'API Groq (très rapide)
+# Note: Pour Ollama en local, langchain-community suffit généralement
+llama-index-embeddings-huggingface # Pour générer des vecteurs localement (gratuit)
+
+# --- Base de Données Vectorielle ---
+chromadb
+
+# --- Utilitaires de manipulation de données ---
+pypdf                       # Indispensable pour extraire le texte des CV en PDF
+python-dotenv               # Pour charger tes clés API depuis le fichier .env en toute sécurité
+
+# --- Interface Graphique (Démo) ---
+streamlit                   # Pour créer le tableau de bord RH interactif

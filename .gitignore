@@ -1,0 +1,11 @@
+# Protéger les clés secrètes (très important !)
+.env
+
+# Ignorer les fichiers temporaires de Python
+__pycache__/
+*.pyc
+
+# Ignorer l'environnement virtuel (si tu en as créé un)
+venv/
+env/
+.venv/

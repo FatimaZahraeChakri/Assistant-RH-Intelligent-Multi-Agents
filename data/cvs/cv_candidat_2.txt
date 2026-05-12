@@ -1,0 +1,13 @@
+Nom : Youssef Rami
+Titre : Développeur Web Full-Stack
+Localisation : Rabat, Maroc
+Langues : Arabe, Français
+
+Compétences techniques :
+- Langages : JavaScript, HTML, CSS, PHP
+- Frameworks : React.js, Node.js, Laravel
+- Bases de données : MySQL
+
+Expérience & Projets :
+- Stage : Création d'un site e-commerce sous WordPress/WooCommerce.
+- Projet : Application de gestion de stock en React.

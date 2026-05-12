@@ -1,0 +1,13 @@
+Nom : Mehdi Tazi
+Titre : Data Scientist Senior (8 ans d'expérience)
+Localisation : Paris, France
+Langues : Français, Anglais bilingue
+
+Compétences techniques :
+- Python, R, Scala
+- Hadoop, Spark, Cassandra
+- Deep Learning avancé, NLP, LLMs
+
+Expérience & Projets :
+- Lead Data Scientist chez TechCorp : Déploiement de modèles prédictifs à grande échelle.
+- Data Analyst chez BankInvest.

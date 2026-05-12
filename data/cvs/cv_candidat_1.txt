@@ -1,0 +1,14 @@
+Nom : Karim Alaoui
+Titre : Élève Ingénieur en 4ème année - AI & Data Science
+Localisation : Casablanca, Maroc
+Langues : Arabe (natif), Français (courant), Anglais (courant)
+
+Compétences techniques :
+- Langages : Python, C#, Java, PHP
+- Bases de données : SQL Server, MySQL, MongoDB, Neo4j
+- IA & Data : Scikit-learn, TensorFlow, Pandas
+- Divers : .NET, React Native
+
+Expérience & Projets :
+- Projet de Fin d'Année : Conception d'un système de recommandation intelligent.
+- Stage : Digitalisation de commandes (Technologies : .NET, SQL Server).

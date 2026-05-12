@@ -1,0 +1,12 @@
+Nom : Sara Mansouri
+Titre : Étudiante en 3ème année Informatique
+Localisation : Casablanca, Maroc
+Langues : Français, Anglais
+
+Compétences techniques :
+- Langages : Python, C++, Java
+- Bases de données : Oracle, PostgreSQL
+
+Expérience & Projets :
+- Projet académique : Jeu d'échecs en Java.
+- Stage observation : Maintenance réseau.
